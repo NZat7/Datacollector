@@ -64,7 +64,7 @@ void loop() {
       digitalWrite(motor2pin1, LOW);
       digitalWrite(motor2pin2, HIGH);
 
-      while (yaw < 90.0 && (millis() - timePrev) < 5000) {
+      while (yaw < 90.0 && (millis() - timePrev) < 9000) {
         unsigned long timeCur = millis();
         float dt = (timeCur - timePrev) / 1000.0;
         timePrev = timeCur;
@@ -101,7 +101,7 @@ void loop() {
       digitalWrite(motor2pin1, HIGH);
       digitalWrite(motor2pin2, LOW);
       
-      while (yaw < 90.0 && (millis() - timePrev) < 5000) {
+      while (yaw < 90.0 && (millis() - timePrev) < 9000) {
         unsigned long timeCur = millis();
         float dt = (timeCur - timePrev) / 1000.0;
         timePrev = timeCur;
