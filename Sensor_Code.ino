@@ -10,8 +10,8 @@
 #include <algorithm>
 
 // --- WiFi Credentials ---
-const char* ssid = "iPhone";
-const char* password = "LEBRONJAMES";
+const char* ssid = "Name";
+const char* password = "Password";
 
 WiFiServer server(80);
 
