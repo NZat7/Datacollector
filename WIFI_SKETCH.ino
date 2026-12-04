@@ -1,8 +1,8 @@
 #include <ESP8266WiFi.h>
 #include <ESP8266WebServer.h>
 
-const char* ssid = "YOUR_SSID";       // Replace with your network name
-const char* password = "YOUR_PASSWORD"; // Replace with your network password
+const char* ssid = "name";       // Replace with your network name
+const char* password = "password"; // Replace with your network password
 
 ESP8266WebServer server(80);
 
