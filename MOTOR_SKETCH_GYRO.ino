@@ -19,10 +19,14 @@ void setup() {
   Wire.begin();
   servo1.attach(servoPin);
   servo1.write(0);
+  
   pinMode(motor1pin1, OUTPUT);
   pinMode(motor1pin2, OUTPUT);
   pinMode(motor2pin1, OUTPUT);
   pinMode(motor2pin2, OUTPUT);
+  
+  pinMode(12, OUTPUT);
+  digitalWrite(12, HIGH);
   
   mpu.initialize();
   long gyroZSum = 0;
