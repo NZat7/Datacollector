@@ -25,9 +25,6 @@ void setup() {
   pinMode(motor2pin1, OUTPUT);
   pinMode(motor2pin2, OUTPUT);
   
-  pinMode(12, OUTPUT);
-  digitalWrite(12, HIGH);
-  
   mpu.initialize();
   long gyroZSum = 0;
   for (int i = 0; i < 100; i++) {
@@ -62,13 +59,14 @@ void loop() {
       delay(700);
 
       yaw = 0;
-      timePrev = millis();
+      unsigned long turnStart = millis();
+      timePrev = turnStart;
       digitalWrite(motor1pin1, HIGH);
       digitalWrite(motor1pin2, LOW);
       digitalWrite(motor2pin1, LOW);
       digitalWrite(motor2pin2, HIGH);
 
-      while (yaw < 90.0 && (millis() - timePrev) < 9000) {
+      while (yaw < 90.0 && (millis() - turnStart) < 9000UL) {
         unsigned long timeCur = millis();
         float dt = (timeCur - timePrev) / 1000.0;
         timePrev = timeCur;
@@ -98,14 +96,15 @@ void loop() {
       delay(700);
 
       yaw = 0;
-      timePrev = millis();
+      unsigned long turnStart = millis();
+      timePrev = turnStart;
       
       digitalWrite(motor1pin1, LOW);
       digitalWrite(motor1pin2, HIGH);
       digitalWrite(motor2pin1, HIGH);
       digitalWrite(motor2pin2, LOW);
       
-      while (yaw < 90.0 && (millis() - timePrev) < 9000) {
+      while (yaw < 90.0 && (millis() - turnStart) < 9000UL) {
         unsigned long timeCur = millis();
         float dt = (timeCur - timePrev) / 1000.0;
         timePrev = timeCur;
