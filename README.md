@@ -5,5 +5,5 @@ Instead of the usage of a controller, The rover should be able to move on a path
 
 When the rover is commanded to use the sensor, the rover should lower the sensor to evaluate the soil beneath it. The sensor should display its readings at all times. However, data should only be recorded once each time the sensor detects that it is inside of the soil.
 
-Image of prototype the rover was based on (not 1:1 with how it looks in real life):
+Prototype the rover was based on (not 1:1 with how it looks in real life):
 ![](image.png)
